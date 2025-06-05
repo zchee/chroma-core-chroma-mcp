@@ -350,6 +350,7 @@ dependencies = [
     { name = "chromadb" },
     { name = "cohere" },
     { name = "httpx" },
+    { name = "huggingface-hub", extra = ["hf-xet"] },
     { name = "mcp", extra = ["cli"] },
     { name = "openai" },
     { name = "pillow" },
@@ -371,9 +372,10 @@ test = [
 
 [package.metadata]
 requires-dist = [
-    { name = "chromadb", specifier = ">=1.0.16" },
+    { name = "chromadb", specifier = ">=1.0.18" },
     { name = "cohere", specifier = ">=5.14.2" },
     { name = "httpx", specifier = ">=0.28.1" },
+    { name = "huggingface-hub", extras = ["hf-xet"], specifier = ">=0.30.1" },
     { name = "mcp", extras = ["cli"], specifier = "==1.6.0" },
     { name = "openai", specifier = ">=1.70.0" },
     { name = "pillow", specifier = ">=11.1.0" },
@@ -950,6 +952,11 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/45/c9/bdbe19339f76d12985bc03572f330a01a93c04dffecaaea3061bdd7fb892/huggingface_hub-0.34.4.tar.gz", hash = "sha256:a4228daa6fb001be3f4f4bdaf9a0db00e1739235702848df00885c9b5742c85c", size = 459768, upload-time = "2025-08-08T09:14:52.365Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/39/7b/bb06b061991107cd8783f300adff3e7b7f284e330fd82f507f2a1417b11d/huggingface_hub-0.34.4-py3-none-any.whl", hash = "sha256:9b365d781739c93ff90c359844221beef048403f1bc1f1c123c191257c3c890a", size = 561452, upload-time = "2025-08-08T09:14:50.159Z" },
+]
+
+[package.optional-dependencies]
+hf-xet = [
+    { name = "hf-xet" },
 ]
 
 [[package]]
